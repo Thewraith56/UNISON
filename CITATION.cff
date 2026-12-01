@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "UNISON: UNcertainty-aware Information Sharing for Online Navigation"
+type: software
+authors:
+  - given-names: Prajith
+version: 1.0.0
+date-released: 2026-11-30
+license: MIT
+keywords:
+  - multi-robot navigation
+  - control barrier functions
+  - Bayesian mapping
+  - safe learning
+references:
+  - type: conference-paper
+    title: "Provably Safe Online Multi-Agent Navigation in Unknown Environments"
+    authors:
+      - family-names: Gao
+        given-names: Zhan
+      - family-names: Yang
+        given-names: Guang
+      - family-names: Bayrooti
+        given-names: Jasmine
+      - family-names: Prorok
+        given-names: Amanda
+    collection-title: "Proceedings of The 8th Conference on Robot Learning"
+    volume: 270
+    start: 5466
+    end: 5486
+    year: 2025

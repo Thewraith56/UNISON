@@ -1,0 +1,30 @@
+{
+ "current labels": {
+  "success": 1.0,
+  "collisions": 0,
+  "timeouts": 0,
+  "spl": 0.9140182325552086,
+  "steps": 153.4125
+ },
+ "clean m=0.05": {
+  "success": 0.9125,
+  "collisions": 5,
+  "timeouts": 2,
+  "spl": 0.8436067210002435,
+  "steps": 169.15
+ },
+ "clean m=0.10": {
+  "success": 1.0,
+  "collisions": 0,
+  "timeouts": 0,
+  "spl": 0.9128314436085679,
+  "steps": 154.1625
+ },
+ "clean m=0.15": {
+  "success": 0.975,
+  "collisions": 0,
+  "timeouts": 2,
+  "spl": 0.877767702177574,
+  "steps": 178.0625
+ }
+}

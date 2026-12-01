@@ -1,0 +1,64 @@
+# Settings marked [paper] are stated in the paper; [ours] are our choices where the paper is silent.
+dt: 0.1                 # [paper] time interval
+max_steps: 1000         # [paper] maximal time step T
+goal_tol: 0.1           # [ours] goal reached when |p - g| <= goal_tol (m)
+comm_radius: 2.5        # [paper] Table 1 communication radius (m)
+n_agents: 8             # [paper]
+world:
+  width: 8.0            # [paper] 8 m x 6 m (stated for the proof of concept)
+  height: 6.0
+  n_obstacles: 6        # [paper]
+  p_rect: 0.67          # [ours] mix of rectangles and circles (Fig. 1b)
+  rect_side: [0.3, 1.2] # [ours]
+  circle_radius: [0.2, 0.5]  # [ours]
+  obstacle_gap: 0.5     # [ours] min clearance between obstacles
+  obstacle_margin: 1.3  # [ours] keeps obstacles in the band between the start and goal rows
+task:
+  layout: top_bottom    # [paper] Fig. 1b / App. E.2: starts on one side, goals on the other, obstacles between
+  border_margin: 0.3    # [ours]
+  obstacle_clearance: 0.2  # [ours] start/goal at least radius+0.2 m from obstacles
+  min_separation: 0.5   # [ours] between starts, and between goals
+agent:
+  radius: 0.1           # [paper]
+  v_max: 0.5            # [paper]
+lidar:
+  n_rays: 50            # [paper]
+  d_max: 1.5            # [paper]
+svm:
+  C: 10.0               # [ours] soft margin; picked on dev seeds (hard margin C=1000 gave a bumpy field and collisions)
+  gamma: 4.0            # [ours] RBF kernel width 1/(2 sigma^2); picked on dev seeds
+  hit_shift: 0.1        # [ours] hit points moved toward the agent by its radius
+  free_before_hit: 0.3  # [ours] extra free sample on each hit ray (see README, ambiguity 1)
+  own_position_free: false     # [ours] the agent's own position is free space
+  neighbour_positions_free: false
+controller:
+  xi: 1.0               # [paper] slack weight
+  eps_clf: 10.0         # [ours] CLF rate
+  k_obs: 1.0            # [ours] class-K gain for the SVM obstacle CBF
+  k_agent: 1.0          # [ours] class-K gain for agent-agent CBFs
+  agent_margin: 0.05    # [ours]
+exploration:
+  enabled: true
+  n_explore: 20         # [ours] steps in exploration mode
+  steps_per_sample: 10  # [ours] steps spent steering toward one sampled state
+  max_resample: 20      # [ours]
+  stuck_window: 10      # [ours] stuck if moved < stuck_move in stuck_window steps
+  stuck_move: 0.05
+  stuck_goal_dist: 0.3
+attention:
+  gamma: 0.5            # [paper] cut-off threshold
+eval:
+  n_envs: 5             # [paper]
+  n_tasks: 10           # [paper]
+  n_trials: 3           # [paper]
+expert:
+  n_trajectories: 200   # [paper] App. E.2
+  n_steps: 200          # [paper]
+  layout: top_bottom    # [paper] obstacles distributed between starts and goals
+  obstacle_margin: 1.3  # [ours] keeps obstacles in the band between start and goal rows
+gat:
+  arch: paper_table     # e_ij = LeakyReLU(a^T[Theta x_i || Theta x_j]), softmax over neighbours, u = NN(x_i, m_i)
+  hidden: 64            # [ours]
+  lr: 1.0e-4            # [paper]
+  epochs: 10000         # [paper]
+  batch_size: 4096      # [ours]

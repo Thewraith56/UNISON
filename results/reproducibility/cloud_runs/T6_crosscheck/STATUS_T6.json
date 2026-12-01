@@ -1,0 +1,14 @@
+{
+ "all_complete": true,
+ "oe_same_as_local": true,
+ "version_differences": {},
+ "runs": {
+  "T6_ours_no_planner": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.805,
+   "collided": 75,
+   "timed_out": 159
+  }
+ }
+}

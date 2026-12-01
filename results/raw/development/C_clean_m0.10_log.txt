@@ -1,0 +1,17 @@
+C_clean_m0.10: 0 done, 150 to run
+  C_clean_m0.10: 10/150  (523s)
+  C_clean_m0.10: 20/150  (893s)
+  C_clean_m0.10: 30/150  (1317s)
+  C_clean_m0.10: 40/150  (1722s)
+  C_clean_m0.10: 50/150  (2135s)
+  C_clean_m0.10: 60/150  (2381s)
+  C_clean_m0.10: 70/150  (2658s)
+  C_clean_m0.10: 80/150  (3017s)
+  C_clean_m0.10: 90/150  (3200s)
+  C_clean_m0.10: 100/150  (3522s)
+  C_clean_m0.10: 110/150  (3820s)
+  C_clean_m0.10: 120/150  (4192s)
+  C_clean_m0.10: 130/150  (4491s)
+  C_clean_m0.10: 140/150  (4807s)
+  C_clean_m0.10: 150/150  (5014s)
+C_clean_m0.10 DONE episodes 150 succ 0.998

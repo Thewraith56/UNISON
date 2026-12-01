@@ -1,0 +1,12 @@
+T7: ALL COMPLETE
+regression ALL PASS; OE-CLBF identical to local machine on first episodes: True
+version differences vs local: none
+elapsed 3.13 h, workers 4
+T7_oe_u0.15            COMPLETE  150/150 eps  success 0.959  collided 30  timed out 19
+T7_ours_u0.15          COMPLETE  150/150 eps  success 0.988  collided 0  timed out 15
+T7_oe_u0.20            COMPLETE  150/150 eps  success 0.952  collided 38  timed out 20
+T7_ours_u0.20          COMPLETE  150/150 eps  success 0.995  collided 0  timed out 6
+T7_oe_u0.25            COMPLETE  150/150 eps  success 0.938  collided 53  timed out 22
+T7_ours_u0.25          COMPLETE  150/150 eps  success 0.985  collided 0  timed out 18
+T7_oe_u0.30            COMPLETE  150/150 eps  success 0.921  collided 72  timed out 23
+T7_ours_u0.30          COMPLETE  150/150 eps  success 0.980  collided 0  timed out 24

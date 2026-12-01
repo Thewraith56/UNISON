@@ -1,0 +1,114 @@
+=== T7 start 2026-11-29 10:25:58  tables ['T7']  budget 11.0 h  cpus 4
+
+added empty tests/__init__.py (import fix only)
+added empty scripts/__init__.py (import fix only)
+import check: ['/tmp/oeclbf_repo/oeclbf/__init__.py', '/tmp/oeclbf_repo/tests/sim_original.py', '/tmp/oeclbf_repo/tests/proposed_original.py', '/tmp/oeclbf_repo/scripts/run_eval.py']
+local machine versions: {'python': '3.12.0', 'numpy': '2.4.1', 'scipy': '1.18.0', 'scikit-learn': '1.9.1', 'torch': '2.11.0+cpu', 'pyyaml': '6.0.2', 'osqp': '1.1.3', 'shapely': '2.1.2'}
+versions used here: {'torch': '2.11.0+cpu', 'numpy': '2.4.1', 'scipy': '1.18.0', 'scikit-learn': '1.9.1', 'osqp': '1.1.3', 'shapely': '2.1.2', 'pyyaml': '6.0.2', 'python': '3.13.18'}
+version differences vs local machine: none (python itself: local 3.12.0, here 3.13.18)
+running scripts/test_regression.py ...
+PASS OE-CLBF new == original, episode (0, 0, 0)
+PASS OE-CLBF explicit defaults == original, episode (0, 0, 0)
+     (info) matches logged A_oeclbf: True
+PASS OE-CLBF new == original, episode (0, 0, 1)
+PASS OE-CLBF explicit defaults == original, episode (0, 0, 1)
+     (info) matches logged A_oeclbf: True
+PASS OE-CLBF new == original, episode (0, 0, 2)
+PASS OE-CLBF explicit defaults == original, episode (0, 0, 2)
+     (info) matches logged A_oeclbf: True
+PASS ours (frozen) new == original, episode (0,0,0)
+PASS ours (frozen) explicit defaults == original
+PASS ours (clean m=0.10) == logged C_clean_m0.10 episode (0,0,0)
+PASS ours (frozen) == logged F_final episode (0,0,0)
+PASS update time 0.15 s: gaps alternate 2,1 (mean 1.5)
+PASS update time 0.3 s: every 3 steps
+PASS update time 0.1 s: every step
+PASS noise per axis within [-beta, beta]
+PASS no-return beams unchanged; hits stay hits
+PASS same (seed, step) -> identical noise (both methods)
+PASS noise mean ~ 0 (got [-0.001  -0.0004])
+PASS beta = 0 returns inputs untouched
+
+ALL PASS
+
+regression ALL PASS.  OE-CLBF first episodes identical to the local machine's A_oeclbf: True ['(info) matches logged A_oeclbf: True', '(info) matches logged A_oeclbf: True', '(info) matches logged A_oeclbf: True']
+runs: ['T7_oe_u0.15', 'T7_ours_u0.15', 'T7_oe_u0.20', 'T7_ours_u0.20', 'T7_oe_u0.25', 'T7_ours_u0.25', 'T7_oe_u0.30', 'T7_ours_u0.30']
+command: -u scripts/run_tables.py T7_oe_u0.15 T7_ours_u0.15 T7_oe_u0.20 T7_ours_u0.20 T7_oe_u0.25 T7_ours_u0.25 T7_oe_u0.30 T7_ours_u0.30 --workers 4
+  T7_oe_u0.15: 0 done, 150 to run
+    T7_oe_u0.15: 25/150  (75s)
+    T7_oe_u0.15: 50/150  (157s)
+    T7_oe_u0.15: 75/150  (224s)
+    T7_oe_u0.15: 100/150  (286s)
+    T7_oe_u0.15: 125/150  (360s)
+    T7_oe_u0.15: 150/150  (439s)
+  T7_oe_u0.15 DONE 150 eps  success 0.959  collided 30  timed out 19  (439s)
+  T7_ours_u0.15: 0 done, 150 to run
+    T7_ours_u0.15: 25/150  (642s)
+    T7_ours_u0.15: 50/150  (1158s)
+    T7_ours_u0.15: 75/150  (1668s)
+    T7_ours_u0.15: 100/150  (2122s)
+    T7_ours_u0.15: 125/150  (2555s)
+    T7_ours_u0.15: 150/150  (2997s)
+  T7_ours_u0.15 DONE 150 eps  success 0.988  collided 0  timed out 15  (2997s)
+  T7_oe_u0.20: 0 done, 150 to run
+    T7_oe_u0.20: 25/150  (51s)
+    T7_oe_u0.20: 50/150  (155s)
+    T7_oe_u0.20: 75/150  (229s)
+    T7_oe_u0.20: 100/150  (289s)
+    T7_oe_u0.20: 125/150  (338s)
+    T7_oe_u0.20: 150/150  (405s)
+  T7_oe_u0.20 DONE 150 eps  success 0.952  collided 38  timed out 20  (405s)
+  T7_ours_u0.20: 0 done, 150 to run
+    T7_ours_u0.20: 25/150  (486s)
+    T7_ours_u0.20: 50/150  (870s)
+    T7_ours_u0.20: 75/150  (1228s)
+    T7_ours_u0.20: 100/150  (1622s)
+    T7_ours_u0.20: 125/150  (1965s)
+    T7_ours_u0.20: 150/150  (2320s)
+  T7_ours_u0.20 DONE 150 eps  success 0.995  collided 0  timed out 6  (2320s)
+  T7_oe_u0.25: 0 done, 150 to run
+    T7_oe_u0.25: 25/150  (63s)
+    T7_oe_u0.25: 50/150  (172s)
+    T7_oe_u0.25: 75/150  (248s)
+    T7_oe_u0.25: 100/150  (302s)
+    T7_oe_u0.25: 125/150  (350s)
+    T7_oe_u0.25: 150/150  (407s)
+  T7_oe_u0.25 DONE 150 eps  success 0.938  collided 53  timed out 22  (407s)
+  T7_ours_u0.25: 0 done, 150 to run
+    T7_ours_u0.25: 25/150  (411s)
+    T7_ours_u0.25: 50/150  (725s)
+    T7_ours_u0.25: 75/150  (1064s)
+    T7_ours_u0.25: 100/150  (1432s)
+    T7_ours_u0.25: 125/150  (1732s)
+    T7_ours_u0.25: 150/150  (2034s)
+  T7_ours_u0.25 DONE 150 eps  success 0.985  collided 0  timed out 18  (2034s)
+  T7_oe_u0.30: 0 done, 150 to run
+    T7_oe_u0.30: 25/150  (44s)
+    T7_oe_u0.30: 50/150  (147s)
+    T7_oe_u0.30: 75/150  (243s)
+    T7_oe_u0.30: 100/150  (291s)
+    T7_oe_u0.30: 125/150  (329s)
+    T7_oe_u0.30: 150/150  (382s)
+  T7_oe_u0.30 DONE 150 eps  success 0.921  collided 72  timed out 23  (383s)
+  T7_ours_u0.30: 0 done, 150 to run
+    T7_ours_u0.30: 25/150  (359s)
+    T7_ours_u0.30: 50/150  (795s)
+    T7_ours_u0.30: 75/150  (1073s)
+    T7_ours_u0.30: 100/150  (1361s)
+    T7_ours_u0.30: 125/150  (1621s)
+    T7_ours_u0.30: 150/150  (1887s)
+  T7_ours_u0.30 DONE 150 eps  success 0.980  collided 0  timed out 24  (1887s)
+runner exit code: 0 
+T7: ALL COMPLETE
+regression ALL PASS; OE-CLBF identical to local machine on first episodes: True
+version differences vs local: none
+elapsed 3.13 h, workers 4
+T7_oe_u0.15            COMPLETE  150/150 eps  success 0.959  collided 30  timed out 19
+T7_ours_u0.15          COMPLETE  150/150 eps  success 0.988  collided 0  timed out 15
+T7_oe_u0.20            COMPLETE  150/150 eps  success 0.952  collided 38  timed out 20
+T7_ours_u0.20          COMPLETE  150/150 eps  success 0.995  collided 0  timed out 6
+T7_oe_u0.25            COMPLETE  150/150 eps  success 0.938  collided 53  timed out 22
+T7_ours_u0.25          COMPLETE  150/150 eps  success 0.985  collided 0  timed out 18
+T7_oe_u0.30            COMPLETE  150/150 eps  success 0.921  collided 72  timed out 23
+T7_ours_u0.30          COMPLETE  150/150 eps  success 0.980  collided 0  timed out 24
+wrote /cloud_runs/working/results_T7.zip

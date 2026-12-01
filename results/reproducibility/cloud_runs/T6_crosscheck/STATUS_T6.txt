@@ -1,0 +1,5 @@
+T6: ALL COMPLETE
+regression ALL PASS; OE-CLBF identical to local machine on first episodes: True
+version differences vs local: none
+elapsed 1.81 h, workers 4
+T6_ours_no_planner     COMPLETE  150/150 eps  success 0.805  collided 75  timed out 159

@@ -1,0 +1,25 @@
+PASS OE-CLBF new == original, episode (0, 0, 0)
+PASS OE-CLBF explicit defaults == original, episode (0, 0, 0)
+     (info) matches logged A_oeclbf: True
+PASS OE-CLBF new == original, episode (0, 0, 1)
+PASS OE-CLBF explicit defaults == original, episode (0, 0, 1)
+     (info) matches logged A_oeclbf: True
+PASS OE-CLBF new == original, episode (0, 0, 2)
+PASS OE-CLBF explicit defaults == original, episode (0, 0, 2)
+     (info) matches logged A_oeclbf: True
+PASS ours (frozen) new == original, episode (0,0,0)
+PASS ours (frozen) explicit defaults == original
+PASS ours (clean m=0.10) == logged C_clean_m0.10 episode (0,0,0)
+PASS ours (frozen) == logged F_final episode (0,0,0)
+PASS update time 0.15 s: gaps alternate 2,1 (mean 1.5)
+PASS update time 0.3 s: every 3 steps
+PASS update time 0.1 s: every step
+PASS noise per axis within [-beta, beta]
+PASS no-return beams unchanged; hits stay hits
+PASS same (seed, step) -> identical noise (both methods)
+PASS noise mean ~ 0 (got [-0.001  -0.0004])
+PASS beta = 0 returns inputs untouched
+
+ALL PASS
+
+--- stderr ---

@@ -1,0 +1,125 @@
+{
+ "REF (0.3, forget 0.9, d0.05)": {
+  "params": {
+   "labels": "clean",
+   "clean_margin": 0.1
+  },
+  "success": 0.99375,
+  "collisions": 1,
+  "timeouts": 0,
+  "spl": 0.9091850718909054,
+  "steps": 151.6875
+ },
+ "fit 0.0176, tau1, d0.05": {
+  "params": {
+   "labels": "clean",
+   "clean_margin": 0.1,
+   "noise_var": 0.0176,
+   "tau": 1.0,
+   "sub_margin": 0.05
+  },
+  "success": 0.9375,
+  "collisions": 9,
+  "timeouts": 1,
+  "spl": 0.8601765684707869,
+  "steps": 152.225
+ },
+ "fit 0.0176, tau1, d0": {
+  "params": {
+   "labels": "clean",
+   "clean_margin": 0.1,
+   "noise_var": 0.0176,
+   "tau": 1.0,
+   "sub_margin": 0.0
+  },
+  "success": 0.93125,
+  "collisions": 9,
+  "timeouts": 2,
+  "spl": 0.8552022136163769,
+  "steps": 157.2
+ },
+ "fit 0.0176, tau3, d0.05": {
+  "params": {
+   "labels": "clean",
+   "clean_margin": 0.1,
+   "noise_var": 0.0176,
+   "tau": 3.0,
+   "sub_margin": 0.05
+  },
+  "success": 0.8875,
+  "collisions": 16,
+  "timeouts": 2,
+  "spl": 0.824121107816884,
+  "steps": 150.63125
+ },
+ "fit 0.0176, tau3, d0": {
+  "params": {
+   "labels": "clean",
+   "clean_margin": 0.1,
+   "noise_var": 0.0176,
+   "tau": 3.0,
+   "sub_margin": 0.0
+  },
+  "success": 0.86875,
+  "collisions": 19,
+  "timeouts": 2,
+  "spl": 0.8091079836145811,
+  "steps": 148.3875
+ },
+ "0.3, tau1, d0.05": {
+  "params": {
+   "labels": "clean",
+   "clean_margin": 0.1,
+   "noise_var": 0.3,
+   "tau": 1.0,
+   "sub_margin": 0.05
+  },
+  "success": 0.99375,
+  "collisions": 1,
+  "timeouts": 0,
+  "spl": 0.9109706606574202,
+  "steps": 151.025
+ },
+ "0.3, tau1, d0": {
+  "params": {
+   "labels": "clean",
+   "clean_margin": 0.1,
+   "noise_var": 0.3,
+   "tau": 1.0,
+   "sub_margin": 0.0
+  },
+  "success": 0.96875,
+  "collisions": 3,
+  "timeouts": 2,
+  "spl": 0.8900398861586082,
+  "steps": 160.2125
+ },
+ "0.3, tau3, d0.05": {
+  "params": {
+   "labels": "clean",
+   "clean_margin": 0.1,
+   "noise_var": 0.3,
+   "tau": 3.0,
+   "sub_margin": 0.05
+  },
+  "success": 0.93125,
+  "collisions": 11,
+  "timeouts": 0,
+  "spl": 0.859108510897164,
+  "steps": 146.16875
+ },
+ "0.3, tau3, d0": {
+  "params": {
+   "labels": "clean",
+   "clean_margin": 0.1,
+   "noise_var": 0.3,
+   "tau": 3.0,
+   "sub_margin": 0.0
+  },
+  "success": 0.925,
+  "collisions": 8,
+  "timeouts": 4,
+  "spl": 0.852565622224821,
+  "steps": 167.7875
+ }
+}

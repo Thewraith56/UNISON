@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unison"
+version = "1.0.0"
+description = "UNISON: UNcertainty-aware Information Sharing for Online Navigation (multi-robot CBF navigation with an online Bayesian safety map)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "numpy>=2.0", "scipy>=1.13", "scikit-learn>=1.5", "osqp>=1.0", "shapely>=2.0",
+  "pyyaml>=6.0", "torch>=2.2", "matplotlib>=3.8",
+]
+
+[tool.setuptools.packages.find]
+include = ["unison*"]

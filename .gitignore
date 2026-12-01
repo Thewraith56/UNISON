@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+*.partial.jsonl
+results/figures/
+results/tables/*.png
+results/raw/variants/
+results/raw/development/noise_var_fit.png

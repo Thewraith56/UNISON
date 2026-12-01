@@ -1,0 +1,63 @@
+{
+ "all_complete": true,
+ "oe_same_as_local": true,
+ "version_differences": {},
+ "runs": {
+  "T7_oe_u0.15": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.9592,
+   "collided": 30,
+   "timed_out": 19
+  },
+  "T7_ours_u0.15": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.9875,
+   "collided": 0,
+   "timed_out": 15
+  },
+  "T7_oe_u0.20": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.9517,
+   "collided": 38,
+   "timed_out": 20
+  },
+  "T7_ours_u0.20": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.995,
+   "collided": 0,
+   "timed_out": 6
+  },
+  "T7_oe_u0.25": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.9375,
+   "collided": 53,
+   "timed_out": 22
+  },
+  "T7_ours_u0.25": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.985,
+   "collided": 0,
+   "timed_out": 18
+  },
+  "T7_oe_u0.30": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.9208,
+   "collided": 72,
+   "timed_out": 23
+  },
+  "T7_ours_u0.30": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.98,
+   "collided": 0,
+   "timed_out": 24
+  }
+ }
+}

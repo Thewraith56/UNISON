@@ -1,0 +1,70 @@
+{
+ "all_complete": true,
+ "oe_same_as_local": true,
+ "version_differences": {},
+ "runs": {
+  "T5_oe_g0.3": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.9608,
+   "collided": 36,
+   "timed_out": 11
+  },
+  "T5_oe_g0.4": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.9667,
+   "collided": 24,
+   "timed_out": 16
+  },
+  "T5_oe_g0.6": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.9517,
+   "collided": 27,
+   "timed_out": 31
+  },
+  "T5_oe_g0.7": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.9458,
+   "collided": 24,
+   "timed_out": 41
+  },
+  "T5_ours_beta1": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.9775,
+   "collided": 12,
+   "timed_out": 15
+  },
+  "T5_ours_beta3": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.985,
+   "collided": 0,
+   "timed_out": 18
+  },
+  "T5_ours_beta0": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.975,
+   "collided": 18,
+   "timed_out": 12
+  },
+  "T5_ours_tau_div3": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.9975,
+   "collided": 0,
+   "timed_out": 3
+  },
+  "T5_ours_tau_x3": {
+   "episodes": 150,
+   "complete": true,
+   "success": 0.97,
+   "collided": 33,
+   "timed_out": 3
+  }
+ }
+}
